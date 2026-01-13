@@ -65,7 +65,7 @@ Create a `Jenkinsfile` in the root of the repository with the following specific
     *   **Deploy**: Archive the produced artifact (`app`).
 3.  **Versioning**:
     *   Implement logic to handle artifact versioning.
-    *   **Release Builds**: If the build is triggered by a Git Tag (e.g., `v1.0.0`), valid `env.TAG_NAME`, rename the artifact to `app-<TAG_NAME>`.
+    *   **Release Builds**: If the build is triggered by a Git Tag (e.g., `v1.0.0`), rename the artifact to `app-<TAG_NAME>`.
     *   **Dev Builds**: For normal branches, rename the artifact to include the branch name and build number (e.g., `app-<BRANCH>-<BUILD_NUM>`).
 
 ### Expected Outcome
